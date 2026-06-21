@@ -1,0 +1,6 @@
+{
+  "name": "Ebbinghaus Vocabulary Companion",
+  "description": "An intelligent English vocabulary companion featuring Ebbinghaus long-term review scheduling, duplicate reduction, 3D dual-sided interactive flashcards, US TTS audio narration, smart holiday freeze mode, AI-powered photo scanning extraction, and standalone off-grid single-file HTML download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
